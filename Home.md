@@ -45,7 +45,7 @@
 
 ## I/O
 
-* 4 USB ports
+* 4 USB 2.0 ports
 * 40 GPIO pins 2.54 mm (100 mil) expansion header: 2x20 strip
  * Providing 27 GPIO pins as well as +3.3 V, +5 V and GND supply lines
 ![GPIO header pin-out](https://github.com/acrobotic/Ai_RPi_Examples/wiki/GPIO_Pi2-element14.com.png)
