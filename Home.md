@@ -25,8 +25,7 @@
 1. After installation is complete installer will reboot.
 1. On first boot, the Raspberry Pi Configuration Tool (`raspi-config`) will start.
 ![raspi-config menu](https://github.com/acrobotic/Ai_RPi_Examples/wiki/raspi-config.png)
-1. Select "Enable Boot the Desktop/Scratch" and select "Desktop".
-
+1. Select "Enable Boot the Desktop/Scratch" and select "Desktop Login as user pi at the Graphical Desktop".
 
 * The default login for Raspbian is username `pi` with the password `raspberry`.
 * If you did not enable the graphical user interface to start automatically, type `startx`. Use `sudo raspi-config` from a terminal to configure the automatic startup of the graphical interface.
@@ -39,12 +38,33 @@
 
 #### VNC
 
+# Software 
+
+## Autostart Console Program
+
+1. Open a terminal.
+1. `sudo nano /etc/rc.local`
+1. Before the `exit 0` (last line), add the absolute path followed by an ampersand (e.g. `/path/to/program.sh &`) to the program or script you wish to have started automatically start on boot.
+
+## Autostart GUI Program
+
+1. Open a terminal.
+1. `mkdir -p ~/.config/autostart/`
+1. `nano ~/.config/autostart/program.sh`
+1. Add the following, change absolute path to program.
+````
+[Desktop Entry] 
+Type=Application
+Exec=/path/to/program.sh
+````
+
 # Specifications
 
 ## CPU and Memory
 
 * Broadcom BCM2836 SoC
  * 900MHz quad-core ARM Cortex-A7 CPU
+ * Hardware floating point
 * 1GB LPDDR2 RAM
 * VideoCore IV 3D graphics core
 
