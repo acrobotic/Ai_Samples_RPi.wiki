@@ -22,8 +22,14 @@
 1. Change default GB/UK language and keyboard layout to US. 
 ![NOOBS with language and keyboard selection highlighted](https://github.com/acrobotic/Ai_RPi_Examples/wiki/noobs.png)
 1. Click Install.
-1. The default login for Raspbian is username `pi` with the password `raspberry`.
-1. To load the graphical user interface type `startx`.
+1. After installation is complete installer will reboot.
+1. On first boot, the Raspberry Pi Configuration Tool (`raspi-config`) will start.
+![raspi-config menu](http://www.raspberrypi.org/documentation/configuration/images/raspi-config.png)
+1. Select "Enable Boot the Desktop/Scratch" and select "Desktop".
+
+
+* The default login for Raspbian is username `pi` with the password `raspberry`.
+* If you did not enable the graphical user interface to start automatically, type `startx`. Use `sudo raspi-config` from a terminal to configure the automatic startup of the graphical interface.
 
 ## Getting Online
 
