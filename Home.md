@@ -11,11 +11,13 @@
 
 ## Getting Started
 
-1. Assemble [PiTray](https://github.com/acrobotic/Ai_Enclosure_RPi/tree/master/RPiB%2B/PiTray_WD) enclosure.
+0. Assemble [PiTray](https://github.com/acrobotic/Ai_Enclosure_RPi/tree/master/RPiB%2B/PiTray_WD) enclosure.
+1. Insert NOOBS (New Out Of the Box Software) microSD card.
 1. Connect [monitor](https://acrobotic.com/dis-00002) using [HDMI to DVI](https://acrobotic.com/cbl-00016).
 1. Connect [mini wireless keyboard and touchpad](https://acrobotic.com/acs-00009) RF USB transceiver.
-1. Insert NOOBS (New Out Of the Box Software) microSD card.
-1. Connect the 5V/2A micro-USB wall adapter micro-USB host port.
+1. Connect [wireless USB adapter](https://acrobotic.com/acs-00001).
+1. Connect the [5V/2A micro-USB wall adapter](https://acrobotic.com/pwr-00012) to micro-USB host port.
+![quick start guide connections](https://github.com/acrobotic/Ai_RPi_Examples/wiki/qsg-0.png)
 1. Change default GB/UK language and keyboard layout to US. 
 ![NOOBS with language and keyboard selection highlighted](https://github.com/acrobotic/Ai_RPi_Examples/wiki/noobs.png)
 1. 
