@@ -20,9 +20,17 @@
 ![quick start guide connections](https://github.com/acrobotic/Ai_RPi_Examples/wiki/qsg-0.png)
 1. Change default GB/UK language and keyboard layout to US. 
 ![NOOBS with language and keyboard selection highlighted](https://github.com/acrobotic/Ai_RPi_Examples/wiki/noobs.png)
-1. 
+1. Click Install.
+1. The default login for Raspbian is username `pi` with the password `raspberry`.
+1. To load the graphical user interface type `startx`.
 
 ## Getting Online
+
+### Remote Access
+
+#### SSH
+
+#### VNC
 
 # Specifications
 
