@@ -5,6 +5,7 @@
 1. [Raspberry Pi Homepage](http://www.raspberrypi.org/)
 1. [Raspberry Pi Official Documentaion](http://www.raspberrypi.org/documentation/)
 1. [Raspberry Pi Forums](http://www.raspberrypi.org/forums/)
+1. [Raspberry Pi StackExchange](https://raspberrypi.stackexchange.com)
 1. [Raspberry Pi 2 Model B](http://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 1. [Raspbeery Pi Code](https://github.com/raspberrypi)
 1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
