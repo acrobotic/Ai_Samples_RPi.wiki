@@ -3,6 +3,7 @@
 ## External Links
 
 1. [Raspberry Pi Homepage](http://www.raspberrypi.org/)
+1. [Raspberry Pi 2 Model B](http://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
 1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon)
 
