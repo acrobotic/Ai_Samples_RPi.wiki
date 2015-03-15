@@ -31,15 +31,47 @@
 * The default login for Raspbian is username `pi` with the password `raspberry`.
 * If you did not enable the graphical user interface to start automatically, type `startx`. Use `sudo raspi-config` from a terminal to configure the automatic startup of the graphical interface.
 
-## Getting Online
-
-### Remote Access
-
-#### SSH
-
-#### VNC
-
 ## Configuration
+
+### Remote Access Console
+
+SSH
+
+### Remote Access GUI
+
+VNC
+
+### Setup WiFi on Corporate WPA2 Network using Client Certificate 
+
+1. Obtain a certificate from an authenticated Windows computer. You will need specific instructions from your company (e.g. http://wiki.wdc.com/wiki/DDT/Linux/WDZone).
+1. Transfer certificate file (e.g. `mycert.pfx`) to the Raspberry Pi. This assumes you are using wired Ethernet to establish a connection while WiFi is being set up.
+1. Open a terminal.
+1. `openssl pkcs12 -in mycert.pfx -clcerts -out user.pem`
+1. `openssl pkcs12 -in mycert.pfx -cacerts -nokeys -out myca.crt`
+1. `sudo mv ca.crt /usr/local/share/ca-certificates/`
+1. `sudo leafpad /etc/wpa_supplicant/wpa_supplicant.conf`
+1. Edit contents to contain the following. Where `ssid` is the name of your wireless network and identity if your fully qualified domain username (e.g. `last_f@domain.example.com`).
+````
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+        ssid="WD-Zone"
+        key_mgmt=WPA-EAP
+        pairwise=TKIP
+        eap=TLS
+        identity="last_f@domain.example.com"
+        client_cert="/home/pi/user.pem"
+        private_key="/home/pi/user.pem"
+        private_key_passwd="my password used when the key was converted/exported"
+        ca_cert="/usr/local/share/ca-certificates/myca.crt"
+}
+````
+1. `sudo leafpad /etc/network/interfaces`
+1. Add the following on line 2.
+````
+auto wlan0
+````
 
 ### Disable screensaver 
 
@@ -74,6 +106,10 @@ xset s noblank     # don't blank the video device
 Type=Application
 Exec=/path/to/program.sh
 ````
+
+### Disable `sudo` Password
+
+See #SUDOERS at http://www.raspberrypi.org/documentation/linux/usage/users.md.
 
 ## Specifications
 
