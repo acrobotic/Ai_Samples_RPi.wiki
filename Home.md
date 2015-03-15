@@ -1,1 +1,28 @@
-Welcome to the Ai_RPi_Examples wiki!
+# Raspberry Pi Hackathon Resources
+
+## External Links
+
+1. [Raspberry Pi Homepage](http://www.raspberrypi.org/)
+1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
+1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon)
+
+## Getting Started
+
+1. Assemble [PiTray](https://github.com/acrobotic/Ai_Enclosure_RPi/tree/master/RPiB%2B/PiTray_WD) enclosure.
+1. Connect [monitor](https://acrobotic.com/dis-00002) using [HDMI to DVI](https://acrobotic.com/cbl-00016).
+1. Connect [mini wireless keyboard and touchpad](https://acrobotic.com/acs-00009) RF USB transceiver.
+1. Insert NOOBS microSD card.
+1. Connect the 5V/2A micro-USB wall adapter micro-USB host port.
+1. If this is the first time booting this root file system, follow the NOOBS installation guide below.
+
+## NOOBS
+
+## Getting Online
+
+# Specifications
+
+# ADC
+
+* None :frowning: 
+ * For basic analog to digital conversion or if you require a smooth analog output, get an [8-bit ADC/DAC I2C device](https://acrobotic.com/brk-00050). 
+ * For extra flexibility but without analog out, add an Arduino to your project using a [Proto Hat](https://acrobotic.com/rpi-00010), [4-channel MOSFET level shifter](https://acrobotic.com/acr-00011), and a [Breaduino](https://acrobotic.com/kit-00006).
