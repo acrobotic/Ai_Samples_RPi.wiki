@@ -49,7 +49,7 @@
 ## Disable video blank
 
 1. Open a terminal.
-1. `sudo nano /etc/X11/xinit/xinitrc`
+1. `sudo leafpad /etc/X11/xinit/xinitrc`
 1. Add the following after the first line
 ````
 xset s off         # don't activate screensaver
@@ -60,14 +60,14 @@ xset s noblank     # don't blank the video device
 ## Autostart Console Program
 
 1. Open a terminal.
-1. `sudo nano /etc/rc.local`
+1. `sudo leafpad /etc/rc.local`
 1. Before the `exit 0` (last line), add the absolute path followed by an ampersand (e.g. `/path/to/program.sh &`) to the program or script you wish to have started automatically start on boot.
 
 ## Autostart GUI Program
 
 1. Open a terminal.
 1. `mkdir -p ~/.config/autostart/`
-1. `nano ~/.config/autostart/program.sh`
+1. `leafpad ~/.config/autostart/program.sh`
 1. Add the following, change absolute path to program.
 ````
 [Desktop Entry] 
