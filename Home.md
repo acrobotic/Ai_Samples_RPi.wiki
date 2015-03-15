@@ -38,7 +38,23 @@
 
 #### VNC
 
-# Software 
+# Configuration
+
+## Disable screensaver 
+
+1. Open a terminal.
+1. `sudo sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`
+
+## Disable video blank
+
+1. Open a terminal.
+1. `sudo nano /etc/X11/xinit/xinitrc`
+1. Add the following after the first line
+````
+xset s off         # don't activate screensaver
+xset -dpms         # disable DPMS (Energy Star) features.
+xset s noblank     # don't blank the video device
+````
 
 ## Autostart Console Program
 
