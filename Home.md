@@ -4,6 +4,7 @@
 
 1. [Raspberry Pi Homepage](http://www.raspberrypi.org/)
 1. [Raspberry Pi 2 Model B](http://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+1. [Raspbeery Pi Code](https://github.com/raspberrypi)
 1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
 1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon)
 
@@ -24,8 +25,9 @@
 
 ## CPU and Memory
 
-* A 900MHz quad-core ARM Cortex-A7 CPU
-* 1GB RAM
+* Broadcom BCM2836 SoC
+ * 900MHz quad-core ARM Cortex-A7 CPU
+* 1GB LPDDR2 RAM
 * VideoCore IV 3D graphics core
 
 * No on-board flash memory
@@ -33,13 +35,15 @@
 ## I/O
 
 * 4 USB ports
-* 40 GPIO pins
-* Full HDMI port
-* Ethernet port
+* 40 GPIO pins 2.54 mm (100 mil) expansion header: 2x20 strip
+ * Providing 27 GPIO pins as well as +3.3 V, +5 V and GND supply lines
+* Full-sized HDMI (rev 1.3 & 1.4) port
+* 10/100 Ethernet port
 * Combined 3.5mm audio jack and composite video
 * Camera interface (CSI)
 * Display interface (DSI)
-* MicroSD card slot
+* MicroSD (SDIO) card slot
+* JTAG (not populated)
 
 * No analog I/O :frowning: 
  * For basic analog to digital conversion or if you require a smooth analog output, get an [8-bit ADC/DAC I2C device](https://acrobotic.com/brk-00050). 
