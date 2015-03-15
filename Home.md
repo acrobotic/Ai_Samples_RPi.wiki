@@ -22,8 +22,25 @@
 
 # Specifications
 
-# ADC
+## CPU and Memory
 
-* None :frowning: 
+* A 900MHz quad-core ARM Cortex-A7 CPU
+* 1GB RAM
+* VideoCore IV 3D graphics core
+
+* No on-board flash memory
+
+## I/O
+
+* 4 USB ports
+* 40 GPIO pins
+* Full HDMI port
+* Ethernet port
+* Combined 3.5mm audio jack and composite video
+* Camera interface (CSI)
+* Display interface (DSI)
+* MicroSD card slot
+
+* No analog I/O :frowning: 
  * For basic analog to digital conversion or if you require a smooth analog output, get an [8-bit ADC/DAC I2C device](https://acrobotic.com/brk-00050). 
  * For extra flexibility but without analog out, add an Arduino to your project using a [Proto Hat](https://acrobotic.com/rpi-00010), [4-channel MOSFET level shifter](https://acrobotic.com/acr-00011), and a [Breaduino](https://acrobotic.com/kit-00006).
