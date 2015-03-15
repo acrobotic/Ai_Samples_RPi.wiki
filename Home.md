@@ -24,7 +24,7 @@
 1. Click Install.
 1. After installation is complete installer will reboot.
 1. On first boot, the Raspberry Pi Configuration Tool (`raspi-config`) will start.
-![raspi-config menu](http://www.raspberrypi.org/documentation/configuration/images/raspi-config.png)
+![raspi-config menu](https://github.com/acrobotic/Ai_RPi_Examples/wiki/raspi-config.png)
 1. Select "Enable Boot the Desktop/Scratch" and select "Desktop".
 
 
