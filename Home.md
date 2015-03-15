@@ -39,14 +39,14 @@
 
 #### VNC
 
-# Configuration
+## Configuration
 
-## Disable screensaver 
+### Disable screensaver 
 
 1. Open a terminal.
 1. `sudo sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`
 
-## Disable video blank
+### Disable video blank
 
 1. Open a terminal.
 1. `sudo leafpad /etc/X11/xinit/xinitrc`
@@ -57,13 +57,13 @@ xset -dpms         # disable DPMS (Energy Star) features.
 xset s noblank     # don't blank the video device
 ````
 
-## Autostart Console Program
+### Autostart Console Program
 
 1. Open a terminal.
 1. `sudo leafpad /etc/rc.local`
 1. Before the `exit 0` (last line), add the absolute path followed by an ampersand (e.g. `/path/to/program.sh &`) to the program or script you wish to have started automatically start on boot.
 
-## Autostart GUI Program
+### Autostart GUI Program
 
 1. Open a terminal.
 1. `mkdir -p ~/.config/autostart/`
@@ -75,9 +75,9 @@ Type=Application
 Exec=/path/to/program.sh
 ````
 
-# Specifications
+## Specifications
 
-## CPU and Memory
+### CPU and Memory
 
 * Broadcom BCM2836 SoC
  * 900MHz quad-core ARM Cortex-A7 CPU
@@ -87,7 +87,7 @@ Exec=/path/to/program.sh
 
 * No on-board flash memory
 
-## I/O
+### I/O
 
 * 4 USB 2.0 ports
 * 40 GPIO pins 2.54 mm (100 mil) expansion header: 2x20 strip
