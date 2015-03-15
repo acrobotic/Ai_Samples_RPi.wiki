@@ -14,11 +14,11 @@
 1. Assemble [PiTray](https://github.com/acrobotic/Ai_Enclosure_RPi/tree/master/RPiB%2B/PiTray_WD) enclosure.
 1. Connect [monitor](https://acrobotic.com/dis-00002) using [HDMI to DVI](https://acrobotic.com/cbl-00016).
 1. Connect [mini wireless keyboard and touchpad](https://acrobotic.com/acs-00009) RF USB transceiver.
-1. Insert NOOBS microSD card.
+1. Insert NOOBS (New Out Of the Box Software) microSD card.
 1. Connect the 5V/2A micro-USB wall adapter micro-USB host port.
-1. If this is the first time booting this root file system, follow the NOOBS installation guide below.
-
-## NOOBS
+1. Change default GB/UK language and keyboard layout to US. 
+![NOOBS with language and keyboard selection highlighted](https://github.com/acrobotic/Ai_RPi_Examples/wiki/noobs.png)
+1. 
 
 ## Getting Online
 
@@ -38,6 +38,7 @@
 * 4 USB ports
 * 40 GPIO pins 2.54 mm (100 mil) expansion header: 2x20 strip
  * Providing 27 GPIO pins as well as +3.3 V, +5 V and GND supply lines
+![GPIO header pin-out](https://github.com/acrobotic/Ai_RPi_Examples/wiki/GPIO_Pi2-element14.com.png)
 * Full-sized HDMI (rev 1.3 & 1.4) port
 * 10/100 Ethernet port
 * Combined 3.5mm audio jack and composite video
