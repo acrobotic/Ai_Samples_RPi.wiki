@@ -97,7 +97,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
             key_mgmt=WPA-EAP
             pairwise=TKIP
             eap=TLS
-            identity="last_f@domain.example.com"
+            identity="username@domain.example.com"
             client_cert="/home/pi/user.pem"
             private_key="/home/pi/user.pem"
             private_key_passwd="my ker password"
