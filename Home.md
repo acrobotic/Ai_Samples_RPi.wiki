@@ -43,8 +43,8 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 
 1. `sudo apt-get update`
 1. `sudo apt-get install x11vnc`
-1. `mkdir -p ~/home/pi/.config/autostart`
-1. `leafpad ~/home/pi/.config/autostart/vnc.desktop`
+1. `mkdir -p ~/.config/autostart`
+1. `leafpad ~/.config/autostart/vnc.desktop`
 1. Enter the following
     ````
     [Desktop Entry]
