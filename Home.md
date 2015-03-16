@@ -46,13 +46,13 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. `mkdir -p ~/home/pi/.config/autostart`
 1. `leafpad ~/home/pi/.config/autostart/vnc.desktop`
 1. Enter the following
-````
-[Desktop Entry]
-Type=Application
-Name=VNC
-Exec=x11vnc -display :0
-StartupNotify=false
-````
+    ````
+    [Desktop Entry]
+    Type=Application
+    Name=VNC
+    Exec=x11vnc -display :0
+    StartupNotify=false
+    ````
 
 ### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
@@ -83,22 +83,22 @@ StartupNotify=false
 1. `sudo mv ca.crt /usr/local/share/ca-certificates/`
 1. `sudo leafpad /etc/wpa_supplicant/wpa_supplicant.conf`
 1. Edit contents to contain the following. Where `ssid` is the name of your wireless network and identity if your fully qualified domain username (e.g. `last_f@domain.example.com`).
-````
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-
-network={
-        ssid="WD-Zone"
-        key_mgmt=WPA-EAP
-        pairwise=TKIP
-        eap=TLS
-        identity="last_f@domain.example.com"
-        client_cert="/home/pi/user.pem"
-        private_key="/home/pi/user.pem"
-        private_key_passwd="my ker password"
-        ca_cert="/usr/local/share/ca-certificates/myca.crt"
-}
-````
+    ````
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+    
+    network={
+            ssid="WD-Zone"
+            key_mgmt=WPA-EAP
+            pairwise=TKIP
+            eap=TLS
+            identity="last_f@domain.example.com"
+            client_cert="/home/pi/user.pem"
+            private_key="/home/pi/user.pem"
+            private_key_passwd="my ker password"
+            ca_cert="/usr/local/share/ca-certificates/myca.crt"
+    }
+    ````
 1. `sudo leafpad /etc/network/interfaces`
 1. Add the following on line 2.
 ````
@@ -111,12 +111,12 @@ auto wlan0
 1. `sudo apt-get install festival festvox-kallpc16k`
 1. `sudo leafpad /etc/rc.local`
 1. Enter the following before the `exit 0`.
-````
-if [ "$_IP" ]; then
-  MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
-  echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
-fi
-````
+    ````
+    if [ "$_IP" ]; then
+      MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
+      echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
+    fi
+    ````
 
 ### Disable screensaver 
 
@@ -128,16 +128,16 @@ fi
 1. Open a terminal.
 1. `sudo leafpad /etc/X11/xinit/xinitrc` (or `/etc/xdg/lxsession/LXDE/autostart`)
 1. Enter the following
-````
-@xset s off
-@xset -dpms
-@xset s noblank
-````
+    ````
+    @xset s off
+    @xset -dpms
+    @xset s noblank
+    ````
 1. `sudo leafpad /etc/lightdm/lightdm.conf`
 1. Enter the following under the `[SeatDefault]` section
-````
-xserver-command=X -s 0 dpms
-````
+    ````
+    xserver-command=X -s 0 dpms
+    ````
 
 ### Autostart Console Program
 
@@ -151,11 +151,11 @@ xserver-command=X -s 0 dpms
 1. `mkdir -p ~/.config/autostart/`
 1. `leafpad ~/.config/autostart/program.sh`
 1. Add the following, change absolute path to program.
-````
-[Desktop Entry] 
-Type=Application
-Exec=/path/to/program.sh
-````
+    ````
+    [Desktop Entry] 
+    Type=Application
+    Exec=/path/to/program.sh
+    ````
 
 ### Disable `sudo` Password
 
