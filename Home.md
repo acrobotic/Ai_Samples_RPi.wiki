@@ -126,6 +126,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
       echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
     fi
     ````
+1. `amixer cset numid=3 1`
 1. Connect a speaker or headphones to the audio jack.
 1. `sudo reboot`
 
