@@ -139,6 +139,16 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. Connect a speaker or headphones to the audio jack.
 1. `sudo reboot`
 
+### Set Timezone
+
+1. `sudo dpkg-reconfigure tzdata`
+1. Select "America/Los_Angeles"
+
+### Synchronize with Network Time Server
+
+1. `sudo apt-get update`
+1. `sudo apt-get install ntpdate`
+
 ### Disable video blank
 
 1. Open a terminal.
