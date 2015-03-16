@@ -26,7 +26,7 @@
 1. After installation is complete installer will reboot.
 1. On first boot, the Raspberry Pi Configuration Tool (`raspi-config`) will start.
 ![raspi-config menu](https://github.com/acrobotic/Ai_RPi_Examples/wiki/raspi-config.png)
-1. Select "Enable Boot the Desktop/Scratch" and select "Desktop Login as user pi at the Graphical Desktop".
+1. Select "Enable Boot the Desktop/Scratch" and select "Desktop Log in as user 'pi' at the graphical desktop".
 
 * The default login for Raspbian is username `pi` with the password `raspberry`.
 * If you did not enable the graphical user interface to start automatically, type `startx`. Use `sudo raspi-config` from a terminal to configure the automatic startup of the graphical interface.
