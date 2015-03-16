@@ -43,8 +43,8 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 
 1. `sudo apt-get update`
 1. `sudo apt-get install x11vnc`
-1. `mkdir -p ~/.config/autostart`
-1. `leafpad ~/.config/autostart/vnc.desktop`
+1. `mkdir -p /home/pi/.config/autostart`
+1. `leafpad /home/pi/.config/autostart/vnc.desktop`
 1. Enter the following
 
     ````
@@ -77,7 +77,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. Enter the file name `mycert.pfx`.
 1. Click Finish.
 1. Transfer certificate file `mycert.pfx` to the Raspberry Pi `/home/pi` directory. 
- * If you have a wired Ethernet connection established and an SSH client on the **host** computer: `scp mycert.pfx  pi@respberrypi.local:~/`
+ * If you have a wired Ethernet connection established and an SSH client on the **host** computer: `scp mycert.pfx  pi@respberrypi.local:/home/pi/`
 1. Open a terminal.
 1. `cd /home/pi`
 1. `openssl pkcs12 -in mycert.pfx -clcerts -out user.pem`
@@ -116,24 +116,28 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 
 1. Open a terminal.
 1. `sudo apt-get install festival festvox-kallpc16k`
-1. `sudo leafpad /etc/rc.local`
-1. Enter the following before the `exit 0`.
+1. `sudo leafpad /home/pi/sayip.sh`
+1. Enter the following.
 
     ````
+    #!/usr/bin/env bash
     # Say the IP address
+    _IP=$(hostname -I)
     if [ "$_IP" ]; then
       MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
       echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
     fi
+    exit 0
+    ````
+1. `sudo leafpad /etc/network/interfaces`
+1. Append the following.
+
+    ````
+    post-up /home/pi/sayip.sh
     ````
 1. `amixer cset numid=3 1`
 1. Connect a speaker or headphones to the audio jack.
 1. `sudo reboot`
-
-### Disable screensaver 
-
-1. Open a terminal.
-1. `sudo sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`
 
 ### Disable video blank
 
@@ -160,8 +164,8 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 ### Autostart GUI Program
 
 1. Open a terminal.
-1. `mkdir -p ~/.config/autostart/`
-1. `leafpad ~/.config/autostart/program.sh`
+1. `mkdir -p /home/pi/.config/autostart/`
+1. `leafpad /home/pi/.config/autostart/program.sh`
 1. Add the following, change absolute path to program.
     ````
     [Desktop Entry] 
