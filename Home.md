@@ -81,7 +81,10 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. Open a terminal.
 1. `cd /home/pi`
 1. `openssl pkcs12 -in mycert.pfx -clcerts -out user.pem`
+1. Enter password used when exporting PFX certificate.
+1. Enter same (or new) password for the PEM certificate. 
 1. `openssl pkcs12 -in mycert.pfx -cacerts -nokeys -out myca.crt`
+1. Enter password used when exporting PFX certificate.
 1. `sudo mv ca.crt /usr/local/share/ca-certificates/`
 1. `sudo leafpad /etc/wpa_supplicant/wpa_supplicant.conf`
 1. Edit contents to contain the following. Where `ssid` is the name of your wireless network and identity if your fully qualified domain username (e.g. `last_f@domain.example.com`).
