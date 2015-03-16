@@ -164,10 +164,11 @@ See #SUDOERS at http://www.raspberrypi.org/documentation/linux/usage/users.md.
 ### CPU and Memory
 
 * Broadcom BCM2836 SoC
- * 900MHz quad-core ARM Cortex-A7 CPU
+ * 900MHz quad-core ARM Cortex-A7 CPU (ARMv7 instruction set)
  * Hardware floating point
-* 1GB LPDDR2 RAM
+* 1GB LPDDR2 RAM (shared with GPU)
 * VideoCore IV 3D graphics core
+ * Broadcom VideoCore IV @ 250 MHz, OpenGL ES 2.0 (24 GFLOPS), 1080p30 MPEG-2 and VC-1 decoder (with license), 1080p30 h.264/MPEG-4 AVC high-profile decoder and encoder
 
 * No on-board flash memory
 
