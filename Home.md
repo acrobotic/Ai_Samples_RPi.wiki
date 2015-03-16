@@ -106,9 +106,11 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
     ````
 1. `sudo leafpad /etc/network/interfaces`
 1. Add the following on line 2.
-````
-auto wlan0
-````
+    ````
+    auto wlan0
+    ````
+1. `sudo service networking restart` (if you are connected via SSH or VNC, you will be disconnected)
+1. Use `ifconfig wlan0` to determine your current wireless IP address.
 
 ### Speak IP Address On Boot
 
