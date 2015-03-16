@@ -41,11 +41,30 @@ SSH
 
 VNC
 
-### Setup WiFi on Corporate WPA2 Network using Client Certificate 
+### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
-1. Obtain a certificate from an authenticated Windows computer. You will need specific instructions from your company (e.g. http://wiki.wdc.com/wiki/DDT/Linux/WDZone).
-1. Transfer certificate file (e.g. `mycert.pfx`) to the Raspberry Pi. This assumes you are using wired Ethernet to establish a connection while WiFi is being set up.
+1. On Windows workstation logged in to Windows domain, click the Start button, Run, then type `mmc`.
+1. Click File > Add/Remove Snap in.
+1. Click Certificate.
+1. Click Add.
+1. Select My User Account.
+1. Click Finish.
+1. You will see the Certificate Console Root has been added to the right panel. Click OK.
+1. Expand Certificates-Current User > Personal > Certificate.
+1. Right-click the root CA certificate
+1. Left-click All Tasks > Export... (Intended Purpose = Client Authentication)
+1. Select Yes.
+1. Export the Private Key. 
+1. Click Next.
+1. Select Choose "Include all certificate..." and “Export all extended properties…”
+1. Enter a password and confirm the password.
+1. Click Browse to save the file to your desktop or the location you prefer.
+1. Enter the file name `mycert.pfx`.
+1. Click Finish.
+1. Transfer certificate file `mycert.pfx` to the Raspberry Pi `/home/pi` directory. 
+ * This assumes you are using wired Ethernet to establish a connection while WiFi is being set up.
 1. Open a terminal.
+1. `cd /home/pi`
 1. `openssl pkcs12 -in mycert.pfx -clcerts -out user.pem`
 1. `openssl pkcs12 -in mycert.pfx -cacerts -nokeys -out myca.crt`
 1. `sudo mv ca.crt /usr/local/share/ca-certificates/`
@@ -63,7 +82,7 @@ network={
         identity="last_f@domain.example.com"
         client_cert="/home/pi/user.pem"
         private_key="/home/pi/user.pem"
-        private_key_passwd="my password used when the key was converted/exported"
+        private_key_passwd="my ker password"
         ca_cert="/usr/local/share/ca-certificates/myca.crt"
 }
 ````
