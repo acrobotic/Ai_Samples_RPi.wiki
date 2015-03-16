@@ -77,7 +77,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. Enter the file name `mycert.pfx`.
 1. Click Finish.
 1. Transfer certificate file `mycert.pfx` to the Raspberry Pi `/home/pi` directory. 
- * This assumes you are using wired Ethernet to establish a connection while WiFi is being set up.
+ * If you have a wired Ethernet connection established and an SSH client: `scp mycert.pfx  pi@respberrypi.local:~/`
 1. Open a terminal.
 1. `cd /home/pi`
 1. `openssl pkcs12 -in mycert.pfx -clcerts -out user.pem`
