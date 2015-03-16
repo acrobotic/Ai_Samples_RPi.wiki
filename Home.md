@@ -35,7 +35,7 @@
 
 ### Remote Access Console
 
-SSH
+SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-access/ssh/ for more details.
 
 ### Remote Access GUI
 
