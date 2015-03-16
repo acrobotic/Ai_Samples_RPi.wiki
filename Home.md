@@ -46,6 +46,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. `mkdir -p ~/.config/autostart`
 1. `leafpad ~/.config/autostart/vnc.desktop`
 1. Enter the following
+
     ````
     [Desktop Entry]
     Type=Application
@@ -53,6 +54,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
     Exec=x11vnc -display :0
     StartupNotify=false
     ````
+
 
 ### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
