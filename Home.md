@@ -118,12 +118,16 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 1. `sudo apt-get install festival festvox-kallpc16k`
 1. `sudo leafpad /etc/rc.local`
 1. Enter the following before the `exit 0`.
+
     ````
+    # Say the IP address
     if [ "$_IP" ]; then
       MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
       echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
     fi
     ````
+1. Connect a speaker or headphones to the audio jack.
+1. `sudo reboot`
 
 ### Disable screensaver 
 
