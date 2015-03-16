@@ -39,7 +39,18 @@ SSH
 
 ### Remote Access GUI
 
-VNC
+1. `sudo apt-get update`
+1. `sudo apt-get install x11vnc`
+1. `mkdir -p ~/home/pi/.config/autostart`
+1. `leafpad ~/home/pi/.config/autostart/vnc.desktop`
+1. Enter the following
+````
+[Desktop Entry]
+Type=Application
+Name=VNC
+Exec=x11vnc -display :0
+StartupNotify=false
+````
 
 ### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
@@ -92,6 +103,19 @@ network={
 auto wlan0
 ````
 
+### Speak IP Address On Boot
+
+1. Open a terminal.
+1. `sudo apt-get install festival festvox-kallpc16k`
+1. `sudo leafpad /etc/rc.local`
+1. Enter the following before the `exit 0`.
+````
+if [ "$_IP" ]; then
+  MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
+  echo "Hello, this is Raspberry Pie. My I P address is $MY_IP" | /usr/bin/festival --tts
+fi
+````
+
 ### Disable screensaver 
 
 1. Open a terminal.
@@ -100,12 +124,17 @@ auto wlan0
 ### Disable video blank
 
 1. Open a terminal.
-1. `sudo leafpad /etc/X11/xinit/xinitrc`
-1. Add the following after the first line
+1. `sudo leafpad /etc/X11/xinit/xinitrc` (or `/etc/xdg/lxsession/LXDE/autostart`)
+1. Enter the following
 ````
-xset s off         # don't activate screensaver
-xset -dpms         # disable DPMS (Energy Star) features.
-xset s noblank     # don't blank the video device
+@xset s off
+@xset -dpms
+@xset s noblank
+````
+1. `sudo leafpad /etc/lightdm/lightdm.conf`
+1. Enter the following under the `[SeatDefault]` section
+````
+xserver-command=X -s 0 dpms
 ````
 
 ### Autostart Console Program
