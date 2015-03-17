@@ -58,7 +58,8 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 
 ### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
-1. On Windows workstation logged in to Windows domain, click the Start button, Run, then type `mmc`.
+1. Log in to a Windows workstation using your personal Windows domain credentials,
+1. Click the Start button, Run, then type `mmc`.
 1. Click File > "Add/Remove Snap in...".
 1. Click Certificates.
 1. Click Add.
