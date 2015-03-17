@@ -93,7 +93,7 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
     update_config=1
     
     network={
-            ssid="WD-Zone"
+            ssid="myssid"
             key_mgmt=WPA-EAP
             pairwise=TKIP
             eap=TLS
