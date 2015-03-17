@@ -214,6 +214,6 @@ See #SUDOERS at http://www.raspberrypi.org/documentation/linux/usage/users.md.
 * MicroSD (SDIO) card slot
 * JTAG (not populated)
 
-* No analog I/O :frowning: 
- * For basic analog to digital conversion or if you require a smooth analog output, get an [8-bit ADC/DAC I2C device](https://acrobotic.com/brk-00050). 
- * For extra flexibility but without analog out, add an Arduino to your project using a [Proto Hat](https://acrobotic.com/rpi-00010), [4-channel MOSFET level shifter](https://acrobotic.com/acr-00011), and a [Breaduino](https://acrobotic.com/kit-00006).
+* No analog or PWM :frowning: 
+ * For analog to digital conversion or if you require a smooth analog output, get an [8-bit ADC/DAC I2C device](https://acrobotic.com/brk-00050). 
+ * For analog input and PWM output, add an Arduino to your project using a [Proto Hat](https://acrobotic.com/rpi-00010), [4-channel MOSFET level shifter](https://acrobotic.com/acr-00011), and a [Breaduino](https://acrobotic.com/kit-00006).
