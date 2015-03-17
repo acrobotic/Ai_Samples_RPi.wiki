@@ -59,19 +59,17 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 ### Setup WiFi on Corporate WPA2 Network using TLS Client Certificate 
 
 1. On Windows workstation logged in to Windows domain, click the Start button, Run, then type `mmc`.
-1. Click File > Add/Remove Snap in.
-1. Click Certificate.
+1. Click File > "Add/Remove Snap in...".
+1. Click Certificates.
 1. Click Add.
-1. Select My User Account.
+1. Select "My User Account".
 1. Click Finish.
-1. You will see the Certificate Console Root has been added to the right panel. Click OK.
-1. Expand Certificates-Current User > Personal > Certificate.
-1. Right-click the root CA certificate
+1. Expand "Certificates - Current User" > Personal > Certificate.
+1. Right-click the personal certificate
 1. Left-click All Tasks > Export... (Intended Purpose = Client Authentication)
-1. Select Yes.
-1. Export the Private Key. 
+1. Select "Yes, export the Private Key". 
 1. Click Next.
-1. Select Choose "Include all certificate..." and “Export all extended properties…”
+1. Select Choose "Include all certificates in the certification path if possible" and "Export all extended properties".
 1. Enter a password and confirm the password.
 1. Click Browse to save the file to your desktop or the location you prefer.
 1. Enter the file name `mycert.pfx`.
