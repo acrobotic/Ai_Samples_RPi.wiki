@@ -9,7 +9,7 @@
 1. [Raspberry Pi 2 Model B](http://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 1. [Raspberry Pi Code](https://github.com/raspberrypi)
 1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
-1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon)
+1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon?limit=all&mode=list)
 
 ## Getting Started
 
