@@ -145,6 +145,8 @@ SSH is enabled by default. See http://www.raspberrypi.org/documentation/remote-a
 
 ### Synchronize with Network Time Server
 
+This will keep your clock synchronized with the `pool.ntp.org` NTP time server. This will persist across reboots.
+
 1. `sudo apt-get update`
 1. `sudo apt-get install ntpdate`
 
