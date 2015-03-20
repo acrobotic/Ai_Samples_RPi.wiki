@@ -166,22 +166,38 @@ This will keep your clock synchronized with the `pool.ntp.org` NTP time server. 
     xserver-command=X -s 0 dpms
     ````
 
-### Autostart Console Program
+### Auto-start Console Program
 
 1. Open a terminal.
 1. `sudo leafpad /etc/rc.local`
-1. Before the `exit 0` (last line), add the absolute path followed by an ampersand (e.g. `/path/to/program.sh &`) to the program or script you wish to have started automatically start on boot.
+1. Before the `exit 0` (last line), add the absolute path to your program followed by an ampersand (e.g. `/path/to/program.sh &`) to the script you wish to have started automatically on boot.
 
-### Autostart GUI Program
+### Auto-start GUI Program
 
 1. Open a terminal.
 1. `mkdir -p /home/pi/.config/autostart/`
-1. `leafpad /home/pi/.config/autostart/program.sh`
-1. Add the following, change absolute path to program.
+1. `leafpad /home/pi/.config/autostart/program.desktop`
+1. Add the following (`Exec` to point to the absolute path to your program).
+
     ````
     [Desktop Entry] 
     Type=Application
     Exec=/path/to/program.sh
+    ````
+
+### Auto-start Console Program in a GUI Terminal
+
+This is useful during development because it allows you to easily see your console program's terminal output and to be able to terminate it easily (`Ctrl-C`).
+
+1. Open a terminal.
+1. `mkdir -p /home/pi/.config/autostart/`
+1. `leafpad /home/pi/.config/autostart/console_program.desktop`
+
+    ````
+    [Desktop Entry]
+    Type=Application
+    Terminal=false
+    Exec=lxterminal --command "/path/to/console/program.sh"
     ````
 
 ### Disable `sudo` Password
