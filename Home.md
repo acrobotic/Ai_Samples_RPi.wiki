@@ -10,6 +10,7 @@
 1. [Raspberry Pi Code](https://github.com/raspberrypi)
 1. [Raspberry Pi Unofficial Wiki](http://elinux.org/RPi_Hub)
 1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon?limit=all&mode=list)
+1. [[Application Examples|Applications]]
 
 ## Getting Started
 
