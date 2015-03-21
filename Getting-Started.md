@@ -1,5 +1,3 @@
-# Raspberry Pi Hackathon Resources
-
 ## External Links
 
 1. [Raspberry Pi Homepage](http://www.raspberrypi.org/)
@@ -12,7 +10,7 @@
 1. [Acrobotic Hackathon Kit](https://acrobotic.com/categories/hackathon?limit=all&mode=list)
 1. [[Application Examples|Applications]]
 
-## Getting Started
+## From 0 to Running with Raspberry Pi 2
 
 0. Assemble [PiTray](https://github.com/acrobotic/Ai_Enclosure_RPi/tree/master/RPiB%2B/PiTray_WD) enclosure.
 1. Insert NOOBS (New Out Of the Box Software) microSD card.
